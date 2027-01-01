@@ -2,7 +2,7 @@
 Check server status support tcp udp url
 > This README is generated every 5 minures by Github action.
 ## Last updated:
-Thu Dec 31 22:43:57 UTC 2026
+Fri Jan  1 03:18:30 UTC 2027
 ## TCP status: 
 |Domain/IP|Port|**Status**|
 |--|--|--|
